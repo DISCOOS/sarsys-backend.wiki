@@ -15,6 +15,7 @@ All development MUST follow the following principles:
 
 # Aggregates
 * AppConfig
+* BaseMap
 * Incidents
   * Subjects
   * Clues
