@@ -19,11 +19,11 @@ All development MUST follow the following principles:
   * Subjects
   * Clues
 * Operations
-  * Units
+  * Objectives
   * Missions
+  * Units
   * Allocated Personnels
   * Allocated Transports
-  * Allocated
 * Tracking
   * Devices
 * Affiliations
