@@ -3,7 +3,10 @@ All development MUST follow the following principles:
 * DDD
 * CQRS
 * Event sourcing
-  * One stream per aggregate
+  * One event stream per aggregate
+  * Events from Event Sourcing (Source Events) SHALL NOT be shared externally
+  * Only Domain Events are available to klients
+
 * Privacy by Design
   * PII is stored only one place
   * New PII uuids are generated for each new context  
@@ -31,3 +34,6 @@ All development MUST follow the following principles:
 * Resources
   * Transports
   * Equipments
+
+# References
+* https://www.innoq.com/en/blog/domain-events-versus-event-sourcing/
