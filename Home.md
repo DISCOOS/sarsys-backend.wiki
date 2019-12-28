@@ -26,10 +26,13 @@ All development MUST follow the following principles:
   * Allocated
 * Tracking
   * Devices
+* Affiliations
+  * Divisions
+  * Departments
+  * FleetMap
 * Personal Identifiable Information (PII)
   * Subjects
   * Personnels
-  * Affiliations
   * Competence
 * Resources
   * Transports
