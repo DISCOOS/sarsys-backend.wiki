@@ -14,8 +14,9 @@ All development MUST follow the following principles:
   * PII CAN be stored in memory in Aggregate roots (lookup from PII context using uuid)
 
 # Aggregates
-* AppConfig
-* BaseMap
+* Tenant
+  * AppConfig
+  * BaseMap
 * Incidents
   * Subjects
   * Clues
