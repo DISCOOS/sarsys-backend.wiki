@@ -6,12 +6,14 @@ All development MUST follow the following principles:
   * One stream per aggregate
 * Privacy by Design
   * PII is stored only one place
-  * Only uuid in streams which are append only
+  * New PII uuids are generated for each new context  
+  * Only PII uuids are stored in streams
+  * PII CAN be stored in memory in Aggregate roots (merge from PII aggregate)
 
 # Aggregates
 * AppConfig
 * Incidents
-  * Persons
+  * Subjects
   * Clues
 * Operations
   * Units
@@ -21,6 +23,11 @@ All development MUST follow the following principles:
   * Allocated
 * Tracking
   * Devices
-* Resources
+* Personal Identifiable Information (PII)
+  * Subjects
   * Personnels
+  * Affiliations
+  * Competence
+* Resources
   * Transports
+  * Equipments
