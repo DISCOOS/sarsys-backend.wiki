@@ -9,9 +9,9 @@ All development MUST follow the following principles:
 
 * Privacy by Design
   * PII is stored only one place
-  * New PII uuids are generated for each new context  
+  * New PII uuids are generated for each shared context of aggregate roots (aka. Incident)  
   * Only PII uuids are stored in streams
-  * PII CAN be stored in memory in Aggregate roots (merge from PII aggregate)
+  * PII CAN be stored in memory in Aggregate roots (lookup from PII context using uuid)
 
 # Aggregates
 * AppConfig
