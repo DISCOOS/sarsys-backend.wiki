@@ -3,7 +3,7 @@ All development MUST follow the following principles:
 * DDD
 * CQRS
 * Event sourcing
-  * One event stream per aggregate
+  * One event stream per aggregate instance (minimises contention with positive locking)
   * Events from Event Sourcing (Source Events) SHALL NOT be shared externally
   * Only Domain Events are available to klients
 
@@ -41,4 +41,5 @@ All development MUST follow the following principles:
   * Equipments
 
 # References
+* https://eventstore.org/blog/the-cost-of-creating-a-stream/
 * https://www.innoq.com/en/blog/domain-events-versus-event-sourcing/
