@@ -4,8 +4,8 @@ All development MUST follow the following principles:
 * CQRS
 * Event sourcing
   * One event stream per aggregate instance (minimises contention with positive locking)
-  * Events from Event Sourcing (Source Events) SHALL NOT be shared externally
-  * Only Domain Events are available to klients
+  * Events from Event Sourcing (Source Events and Domain Events) SHALL NOT be shared externally
+  * Only Integration Events are shared between bounded contexts
 
 * Privacy by Design
   * PII is stored only one place
